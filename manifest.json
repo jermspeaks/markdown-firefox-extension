@@ -18,7 +18,8 @@
   "commands": {
     "copy-markdown-link": {
       "suggested_key": {
-        "default": "Alt+Shift+C"
+        "default": "Alt+Shift+C",
+        "mac": "Command+Shift+F"
       },
       "description": "Copy a Markdown-formatted link to the clipboard"
     }

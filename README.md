@@ -12,15 +12,12 @@ This Chrome Extension, "Copy Link to Markdown", allows users to quickly copy the
 
 ## Installation
 
-This extension is available for Chrome. You can install it from the [Chrome Web Store](#) (Link to your extension in the Chrome Web Store).
+This extension is available for Firefox. Manual installation steps below:
 
-Alternatively, to install the extension manually:
-
-1. Clone this repository or download it as a ZIP file and extract it.
-2. Open Chrome and navigate to `chrome://extensions/`.
-3. Enable "Developer mode" at the top right.
-4. Click "Load unpacked" and select the directory where you extracted the extension files.
-5. The extension should now appear in your extensions list and be ready to use.
+1. Navigate to the Add-ons Page: In the address bar, type about:debugging and press Enter.
+2. Load the Temporary Add-on by clicking on "This Firefox" in the left-hand sidebar.
+3. Click the "Load Temporary Add-on..." button.
+4. Navigate to your project folder (copy-link-to-markdown-firefox) and select the manifest.json file.
 
 ## Usage
 
