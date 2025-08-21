@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Link to Markdown",
+  "version": "1.0",
+  "description": "Quickly copies the current page's title and URL in Markdown format.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "copy-markdown-link": {
+      "suggested_key": {
+        "default": "Alt+Shift+C"
+      },
+      "description": "Copy a Markdown-formatted link to the clipboard"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
